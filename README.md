@@ -23,7 +23,7 @@ The plugin transliterates slugs during WordPress sanitization, including slugs f
 ## Installation
 
 1. If you're switching from Cyrlitera or another slug transliteration plugin, deactivate it first.
-2. Upload [cyrl-lat.zip](cyrl-lat.zip) through **Plugins → Add New Plugin → Upload Plugin**. For manual installation, copy the [cyrl-lat](cyrl-lat/) folder into `wp-content/plugins/`.
+2. Upload [cyrl-lat.zip](https://github.com/azwiki/cyrl-lat/releases/latest/download/cyrl-lat.zip) through **Plugins → Add New Plugin → Upload Plugin**. For manual installation, copy the [cyrl-lat](cyrl-lat/) folder into `wp-content/plugins/`.
 3. Activate **Cyrl-Lat Slugs** on the **Plugins** screen.
 
 ## Set a custom slug
