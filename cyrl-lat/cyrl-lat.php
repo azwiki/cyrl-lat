@@ -1,8 +1,10 @@
 <?php
 /**
  * Plugin Name: Cyrl-Lat Slugs
+ * Plugin URI: https://github.com/azwiki/cyrl-lat
  * Description: Converts Belarusian, Ukrainian, Russian, and Polish titles to ASCII slugs.
  * Version: 1.1.0
+ * Author: AZWiki
  * License: GPL-2.0-or-later
  */
 
